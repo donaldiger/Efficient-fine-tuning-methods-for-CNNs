@@ -1,4 +1,4 @@
-# Efficient-fine-tuning-methods-for-large-neural-networks
+# Efficient-fine-tuning-methods
 
 An ImageNet-pretrained ResNet18 is fine-tuned on CIFAR-10 with full fine-tuning (FFT), LoRA (r = 8) and GeoLoRA.
 Forgetting is measured on ImageNet with the original head, then analysed through weight geometry, intruder
